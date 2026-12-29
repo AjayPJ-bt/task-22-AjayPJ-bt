@@ -64,17 +64,45 @@
 
 // export default App
 
-import React from 'react'
-import './App.css'
-import UserRegistration from './Components/UserRegistration'
+// import React from 'react'
+// import './App.css'
+// import UserRegistration from './Components/UserRegistration'
 
-function App() {
+// function App() {
+//   return (
+//     <div className='App'>
+//       <UserRegistration />
+//     </div>
+//   )
+// }
+
+// export default App
+
+import { useContext } from 'react'
+import './App.css'
+import { ThemeContext, ThemeProvider } from './Module2/ThemeContext'
+import Header from './Module2/Header'
+import Dashboard from './Module2/Dashboard'
+import Footer from './Module2/Footer'
+
+function Page() {
+  const { theme } = useContext(ThemeContext)
+
   return (
-    <div className='App'>
-      <UserRegistration />
+    <div className={`App ${theme}`}>
+      <Header />
+      <Dashboard />
+      <Footer />
     </div>
   )
 }
 
-export default App
+function App() {
+  return (
+    <ThemeProvider>
+      <Page />
+    </ThemeProvider>
+  )
+}
 
+export default App
