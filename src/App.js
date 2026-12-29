@@ -50,18 +50,31 @@
 
 // export default App
 
+// import React from 'react'
+// import CounterApplication from './Components/CounterApplication'
+// import './App.css'
+
+// function App() {
+//   return (
+//     <div className='App'>
+//       <CounterApplication/>
+//     </div>
+//   )
+// }
+
+// export default App
+
 import React from 'react'
-import CounterApplication from './Components/CounterApplication'
 import './App.css'
+import UserRegistration from './Components/UserRegistration'
 
 function App() {
   return (
     <div className='App'>
-      <CounterApplication/>
+      <UserRegistration />
     </div>
   )
 }
 
 export default App
-
 
