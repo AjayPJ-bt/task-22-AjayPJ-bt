@@ -11,17 +11,42 @@
 
 // export default App
 
-import React from 'react'
-import Employees from './Components/Employees'
+// import React from 'react'
+// import Employees from './Components/Employees'
+
+// function App() {
+//   return (
+//     <div>
+//       <Employees/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+// import React from 'react'
+// import CourseDashboard from './Components/CourseDashboard'
+
+// function App() {
+//   return (
+//     <div>
+//       <CourseDashboard/>
+//     </div>
+//   )
+// }
+
+// export default App
+
+import './App.css'
+import CourseDashboard from './Components/CourseDashboard'
 
 function App() {
   return (
-    <div>
-      <Employees/>
+    <div className="App">
+      <CourseDashboard />
     </div>
   )
 }
 
 export default App
-
 

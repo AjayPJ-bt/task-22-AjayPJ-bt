@@ -1,3 +1,15 @@
+.grid{
+  display : grid;
+  grid-template-columns: repeat(auto , minmax(220px, 1fr));
+  gap:16px;
+  padding:16px;
+}
+
+.card{
+  border: 5px solid #1776e4;
+  border-radius: 8px;
+  padding: 16px;
+}
 .App {
   text-align: center;
 }
