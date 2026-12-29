@@ -1,3 +1,5 @@
+import React from "react"
+
 const courses = [
   {name: "React", trainer: "Ajay", duration: "6 weeks" },
   {name: "JavaScript", trainer: "Arun", duration: "4 weeks" },

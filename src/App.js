@@ -37,16 +37,31 @@
 
 // export default App
 
+// import './App.css'
+// import CourseDashboard from './Components/CourseDashboard'
+
+// function App() {
+//   return (
+//     <div className="App">
+//       <CourseDashboard />
+//     </div>
+//   )
+// }
+
+// export default App
+
+import React from 'react'
+import CounterApplication from './Components/CounterApplication'
 import './App.css'
-import CourseDashboard from './Components/CourseDashboard'
 
 function App() {
   return (
-    <div className="App">
-      <CourseDashboard />
+    <div className='App'>
+      <CounterApplication/>
     </div>
   )
 }
 
 export default App
+
 
